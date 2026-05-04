@@ -189,7 +189,7 @@ def train(timesteps: int = 2_000_000, seed: int = 0):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--timesteps", type=int, default=2_000_000)
+    parser.add_argument("--timesteps", type=int, default=10_000_000)
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
     train(timesteps=args.timesteps, seed=args.seed)
